@@ -1,0 +1,11 @@
+. /lib/functions/uci-defaults.sh
+
+board_config_update
+
+ucidef_set_hostname "H5000M"
+ucidef_set_root_password_plain "admin"
+ucidef_set_country "CN"
+ucidef_set_wireless "2g" "iPhone 5s" "sae-mixed" "asdfghjkl"
+ucidef_set_wireless "5g" "MI 2s" "sae-mixed" "zxcvbnm"
+
+board_config_flush
