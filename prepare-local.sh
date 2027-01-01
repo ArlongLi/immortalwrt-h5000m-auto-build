@@ -23,7 +23,7 @@ fi
 echo "add feeds"
 cat feeds.conf.default > feeds.conf
 echo "" >> feeds.conf
-echo "src-git qmodem https://github.com/FUjr/QModem.git;satble" >> feeds.conf
+echo "src-git qmodem https://github.com/FUjr/QModem.git;stable" >> feeds.conf
 echo "update files"
 rm -rf files
 cp -r ../files .
