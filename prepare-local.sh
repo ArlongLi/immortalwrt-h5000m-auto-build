@@ -39,11 +39,11 @@ cat ../h5000m.config > .config
 echo "make defconfig"
 make defconfig || { echo "defconfig failed"; exit 1; }
 echo "diff initial config and new config:"
-diff ../xgp.config .config
+diff ../h5000m.config .config
 echo "diff initial config and new config (from old config only):"
-diff ../xgp.config .config | grep -e "^<" | grep -v "^< #"
+diff ../h5000m.config .config | grep -e "^<" | grep -v "^< #"
 echo "diff initial config and new config (from new config only):"
-diff ../xgp.config .config | grep -e "^>" | grep -v "^> #"
+diff ../h5000m.config .config | grep -e "^>" | grep -v "^> #"
 echo "check device exist"
 
 
